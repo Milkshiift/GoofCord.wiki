@@ -13,7 +13,7 @@ If you think there are errors in this FAQ or improvements that could be made, pl
 ## That's all we can do from the client?
 * Yes, sadly. In terms of **tracking** (analytics) Discord is relatively light compared to other companies, it is easy to block. The primary privacy concern arises from the lack of encryption, which we can do (almost) nothing about.
 
-## Can we do something about the lack of encryption?
+## Can encryption be addressed in any way?
 * Yes, to a certain extent. An option exists in the form of the Vencord plugin called "InvisibleChat", allowing message encryption using a designated key. However, this requires all conversation participants to install the plugin and possess the encryption key. At present, using [Signal](https://www.signal.org/) might prove more user-friendly.
 
 ## What steps can I take personally to improve privacy and anonymity?
