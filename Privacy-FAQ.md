@@ -6,7 +6,7 @@ If you think there are errors in this FAQ or improvements that could be made, pl
 * You should read [this article](https://www.privacyguides.org/en/basics/why-privacy-matters/).
 
 ## How does GoofCord enhance user privacy?
-1. **Blocking Tracking:** GoofCord prevents network requests to unwanted tracking URLs, including Google's tracking for YouTube embeds.
+1. **Blocking Tracking:** GoofCord prevents network requests to unwanted tracking URLs, including Youtube and Spotify embed tracking.
 2. **User Agent Masking:** GoofCord changes your user agent to a standard Chrome profile, preventing Discord from detecting a custom client.
 3. **Containerizing Discord**: GoofCord operates entirely within its standalone environment, ensuring Discord remains isolated within the app.
 
