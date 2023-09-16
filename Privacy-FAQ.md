@@ -1,4 +1,4 @@
-Last time this page was updated on version: 0.7.0
+Last time this page was updated on version: 0.7.5
 
 If you think there are errors in this FAQ or improvements that could be made, please open an issue.
 
@@ -10,11 +10,11 @@ If you think there are errors in this FAQ or improvements that could be made, pl
 2. **User Agent Masking:** GoofCord changes your user agent to a standard Chrome profile, preventing Discord from detecting a custom client.
 3. **Containerizing Discord**: GoofCord operates entirely within its standalone environment, ensuring Discord remains isolated within the app.
 
-## That's all we can do from the client?
-* Yes, sadly. In terms of **tracking** (analytics) Discord is relatively light compared to other companies, it is easy to block. The primary privacy concern arises from the lack of encryption, which we can do (almost) nothing about.
-
 ## Can encryption be addressed in any way?
-* Yes, to a certain extent. An option exists in the form of the Vencord plugin called "InvisibleChat", allowing message encryption using a designated key. However, this requires all conversation participants to install the plugin and possess the encryption key. At present, using [Signal](https://www.signal.org/) might prove more user-friendly.
+* Yes, to a certain extent. An option exists in the form of the Vencord plugin called "InvisibleChat", allowing message encryption using a designated key. However, this requires all conversation participants to install the plugin and possess the encryption key. GoofCord also [plans](https://github.com/Milkshiift/GoofCord/wiki/Roadmap) on adding a more convenient native message encryption support. At present, using [Signal](https://www.signal.org/) might prove more user-friendly.
+
+## Does GoofCord improve my security?
+* At the time this was written (0.7.5) GoofCord does not do anything specific to improve security, though improvements are [planned](https://github.com/Milkshiift/GoofCord/wiki/Roadmap).
 
 ## What steps can I take personally to improve privacy and anonymity?
 1. Use an encrypted DNS provider that blocks trackers and supports DoH like NextDNS or Quad9. [More about it.](https://www.privacyguides.org/en/dns/?h=dns)
