@@ -2,7 +2,7 @@ Features before 0.7.5 are not described.
 
 ⚠️ - Top priority
 
-- [ ] arRPC (Rich Presence) support.
+- [X] arRPC (Rich Presence) support.
 - [ ] Check if chrome extensions are from the user and aren't malicious. ⚠️
 - [ ] Local Storage encryption and password protection. ⚠️
 - [ ] Ability for users to load their js scripts.
