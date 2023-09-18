@@ -1,7 +1,7 @@
 Features before 0.7.5 are not described.
 
 ⚠️ - Top priority    
-:information_source: - Cancelled
+🛑 - Cancelled
 
 - [X] arRPC (Rich Presence) support.
 - [ ] Ability for users to load their js scripts.
@@ -9,6 +9,6 @@ Features before 0.7.5 are not described.
 - [ ] Proper multi-instance support?
 - [ ] End-to-end message encryption. ⚠️
 - [ ] Switch to Bun and Gluon. Not possible at the moment.
-- [ ] Check if chrome extensions are from the user and aren't malicious. :information_source: Useless without Local Storage encryption.
-- [ ] Local Storage encryption and password protection. :information_source: Probably impossible with electron.
+- [ ] Check if chrome extensions are from the user and aren't malicious. 🛑 Useless without Local Storage encryption.
+- [ ] Local Storage encryption and password protection. 🛑 Probably impossible with electron.
 
