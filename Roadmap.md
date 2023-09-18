@@ -6,7 +6,7 @@ Features before 0.7.5 are not described.
 - [X] arRPC (Rich Presence) support.
 - [ ] Ability for users to load their js scripts.
 - [ ] High resolution streaming.
-- [ ] Proper multi-instance support?
+- [ ] Tabs support
 - [ ] End-to-end message encryption through packet interception. ⚠️
 - [ ] Switch to Bun and Gluon. Not possible at the moment.
 - [ ] Check if chrome extensions are from the user and aren't malicious. 🛑 Useless without Local Storage encryption.
