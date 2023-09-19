@@ -5,6 +5,7 @@ Features before 0.7.5 are not described.
 
 - [X] arRPC (Rich Presence) support.
 - [ ] Ability for users to load their js scripts.
+- [ ] A minimal helper mod
 - [ ] High resolution streaming.
 - [ ] Tabs support
 - [ ] End-to-end message encryption through packet interception. ⚠️
