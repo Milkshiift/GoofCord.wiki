@@ -9,6 +9,8 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [X] A minimal helper mod
 - [X] Ability for users to load their js scripts.
 - [ ] High resolution streaming.
+- [ ] macOS support.
+- [ ] arm support.
 - [ ] Check if chrome extensions are from the user and aren't malicious. ⚠️
 - [ ] Local Storage encryption and password protection. ⚠️
 - [ ] Tabs support
