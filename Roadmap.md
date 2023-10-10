@@ -15,5 +15,6 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [ ] Check if chrome extensions are from the user and aren't malicious. ⚠️
 - [ ] Token encryption. ⚠️
 - [ ] Tabs support
+- [ ] Spacebar support (when it comes back to life).
 - [ ] Switch to Bun and Gluon. Not possible at the moment.
 
