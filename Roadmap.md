@@ -15,6 +15,7 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [ ] Check if chrome extensions are from the user and aren't malicious. ⚠️
 - [ ] Token encryption. ⚠️
 - [ ] Tabs support
+- [ ] Switch to [supermium](https://github.com/win32ss/supermium-electron)
 - [ ] Spacebar support (when it comes back to life).
 - [ ] Switch to Bun and Gluon. Not possible at the moment.
 
