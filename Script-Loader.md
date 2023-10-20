@@ -1,4 +1,4 @@
-Script loader is a GoofCord feature that allows loading of custom js code from a local folder. Scripts are NOT Vencord plugins.
+Script loader is a GoofCord feature that allows the loading of custom js code from a local folder. Scripts are NOT Vencord plugins.
 
 # How to add a script
 1. Open the scripts folder. That can be done from GoofCord settings
@@ -68,4 +68,4 @@ Additional patches can be added by adding another patch object to the array. See
 
 # Default GoofCord scripts
 GoofCord has its own [collection of scripts](https://github.com/Milkshiift/GoofCord-Scripts) that get installed & updated by default.
-You can disabled auto-installation of those scripts from settings or disable only some of them from by adding ".disabled" to their file name.
+You can disable auto-installation of those scripts from settings or disable only some of them by adding ".disabled" to their file name.
