@@ -6,11 +6,10 @@ Features are marked done when a commit with that feature has been pushed, not wh
 🛑 - Cancelled
 
 - [X] arRPC (Rich Presence) support.
-- [X] A minimal helper mod
 - [X] Ability for users to load their js scripts.
+- [X] macOS support.
 - [ ] Easy to use end-to-end message encryption. ⚠️
 - [ ] High resolution streaming.
-- [ ] macOS support.
 - [ ] arm support.
 - [ ] Check if chrome extensions are from the user and aren't malicious. ⚠️
 - [ ] Token encryption. ⚠️
