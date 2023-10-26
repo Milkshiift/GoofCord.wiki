@@ -8,9 +8,11 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [X] arRPC (Rich Presence) support.
 - [X] Ability for users to load their js scripts.
 - [X] macOS support.
+- [X] arm support.
 - [ ] Easy to use end-to-end message encryption. ⚠️
 - [ ] High resolution streaming.
-- [ ] arm support.
+- [ ] Ability to use user icons
+- [ ] A second collection of default scripts (full and minimal collections)
 - [ ] Check if chrome extensions are from the user and aren't malicious. ⚠️
 - [ ] Token encryption. ⚠️
 - [ ] Tabs support
