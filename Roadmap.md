@@ -13,7 +13,7 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [ ] High resolution streaming.
 - [ ] Ability to use user icons
 - [ ] A second collection of default scripts (full and minimal collections)
-- [ ] Check if chrome extensions are from the user and aren't malicious. ⚠️
+- [ ] Check if chrome extensions and scripts are from the user and aren't malicious. ⚠️
 - [ ] Token encryption. ⚠️
 - [ ] Tabs support
 - [ ] Switch to [supermium](https://github.com/win32ss/supermium-electron)
