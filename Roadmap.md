@@ -9,7 +9,7 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [X] Ability for users to load their js scripts.
 - [X] macOS support.
 - [X] arm support.
-- [ ] Easy to use end-to-end message encryption. ⚠️
+- [X] Easy to use end-to-end message encryption.
 - [ ] High resolution streaming.
 - [ ] Ability to use user icons
 - [ ] A second collection of default scripts (full and minimal collections)
