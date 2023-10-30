@@ -31,11 +31,12 @@ Usually .js, but can be .js.disabled or .disabled if you want to disable the scr
 
 ## Headers
 Headers are JSDoc style comments specifying info about the script. Example:
-```
+```JavaScript
 /**
  * @name ConsoleSupressor
  * @description Suppresses Discord logger
  * @version 2.0.0
+ * @minGCVer 1.0.0 // A lowest GoofCord version that the script is going to load in
  */
 ```
 While currently used for console logging, they might serve other purposes in the future.
