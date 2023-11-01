@@ -2,7 +2,7 @@ This page will help you setup message encryption and answer some questions along
 
 ## Step-by-step guide on how to enable message encryption
 1. Open GoofCord settings. This can be done with the top most button in the Discord settings, or with a `Ctrl+Shift+'` key combination.
-2. In the "Script loader and script settings" category specify your passwords. They should be split up by commas, like this: `HelloWorld, test`. You can read more about passwords here.
+2. In the "Script loader and script settings" category specify your passwords. They should be split up by commas, like this: `HelloWorld, test`. You can read more about passwords [here](https://github.com/Milkshiift/GoofCord/wiki/Message-Encryption#passwords).
 3. (Optional) Specify a cover message. People without the password will see this message.
 4. Fully restart GoofCord. This can be done with `Ctrl+Q` or through the tray icon.
 5. Press F10 to activate message encryption. A lock icon will appear near the top left corner, this indicates that the message encryption was enabled. You can deactivate encryption mode by pressing the F10 button again.
