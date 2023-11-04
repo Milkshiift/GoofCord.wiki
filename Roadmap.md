@@ -11,10 +11,11 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [X] arm support.
 - [X] Easy to use end-to-end message encryption.
 - [X] High resolution streaming.
-- [ ] Global Push-To-Talk
-- [ ] Ability to use user icons
+- [ ] Panic mode ⚠️
 - [ ] Check if chrome extensions and scripts are from the user and aren't malicious. ⚠️
 - [ ] Token encryption. ⚠️
+- [ ] Global Push-To-Talk
+- [ ] Ability to use user icons
 - [ ] Tabs support
 - [ ] Switch to [supermium](https://github.com/win32ss/supermium-electron)
 - [ ] Spacebar support (when it comes back to life).
