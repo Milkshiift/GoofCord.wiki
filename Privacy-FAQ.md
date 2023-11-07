@@ -10,7 +10,7 @@ Last time this page was updated on version: 1.0.0
 * At the time that this was written (1.0.0) GoofCord does not do anything specific to improve security, though improvements are [planned](https://github.com/Milkshiift/GoofCord/wiki/Roadmap). Security is important, and I will not leave it as it is.
 
 ## How safe is message encryption?
-* Decently safe, current level of security should be enough for most users. But I have to say, there currently are some loopholes. All of them require access to the victims computer though, and should be fixed after some time.
+* Decently safe, current level of security should be enough for most users. But I have to say, there currently are some loopholes. All of them require access to the victim's computer though, and should be fixed after some time.
 
 ## What steps can I take personally to improve privacy and anonymity?
 1. Use an encrypted DNS provider that blocks trackers and supports DoH like NextDNS or Quad9. [More about it.](https://www.privacyguides.org/en/dns/?h=dns)
