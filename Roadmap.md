@@ -14,6 +14,7 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [ ] ⚠️ Panic mode
 - [ ] ⚠️ Check if chrome extensions and scripts are from the user and aren't malicious.
 - [ ] ⚠️ Token encryption.
+- [ ] Add more Vencord support for script loader
 - [ ] Global Push-To-Talk
 - [ ] Ability to use user icons
 - [ ] Tabs support
