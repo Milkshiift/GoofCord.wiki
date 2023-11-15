@@ -13,7 +13,7 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [X] High resolution streaming.
 - [ ] ⚠️ Panic mode
 - [ ] ⚠️ Check if chrome extensions and scripts are from the user and aren't malicious.
-- [ ] ⚠️ Token encryption.
+- [ ] Token encryption.
 - [ ] Add more Vencord support for script loader
 - [ ] Global Push-To-Talk
 - [ ] Ability to use user icons
