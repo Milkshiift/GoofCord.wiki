@@ -11,7 +11,7 @@ Last time this page was updated on version: 1.1.0
 If security is a paramount concern for you, it is advisable not to use GoofCord. Possible threats include:    
 \- Discord token stealing    
 \- Compromise of message encryption passwords     
-Both of them are _technically_ achievable with malware. I can't do anything about message encryption passwords as they are already stored encrypted with an OS key. This is not a problem, but can be if you don't use TPM and secure boot (you likely are).     
+Both of them are _technically_ achievable with malware. I can't do anything about message encryption passwords as they are already stored encrypted with an OS key. This is not a problem, but can be if you don't use TPM and secure boot (you likely are using them).     
 Token stealing prevention is not possible too. There are three types of token stealers, and we can theoretically protect the token only from one of them.    
 The best way to protect yourself is to not get any malware in the first place.
 
