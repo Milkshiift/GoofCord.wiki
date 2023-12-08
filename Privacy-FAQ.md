@@ -4,7 +4,7 @@ Last time this page was updated on version: 1.1.0
 1. **Blocking Tracking:** GoofCord prevents network requests to all unwanted tracking URLs, including Youtube and Spotify embed tracking.
 2. **Containerizing Discord**: GoofCord operates entirely within its standalone environment, ensuring Discord remains isolated within the app.
 3. **Message Encryption**: GoofCord can securely encrypt all your messages with end-to-end encryption, so no one except you and your recipient could see the messages.
-4. **User Agent Masking:** GoofCord changes your user agent to a standard Chrome profile, preventing Discord from detecting a custom client.
+4. **User Agent Masking:** GoofCord changes your user agent to a standard Chrome profile, preventing Discord from detecting a custom client. This may sound cool but when the tracking is blocked data about your client is not sent anyways.
 
 ## Does GoofCord improve my security?
 * At the time that this was written (1.1.0) GoofCord doesn't do anything specific to improve security, except for maybe message encryption.    
@@ -25,7 +25,7 @@ The best way to protect yourself is to not get any malware in the first place.
 4. Don't use Discord for personal, private messages without encryption. Discord can see everything you write.
 5. Don't connect your accounts to Discord through "Connections" or specify them in "About me".
 6. For those aiming to maintain full anonymity, using Discord through TOR **from the start** is recommended. However, remember that using your real IP address or sharing personal details such as phone numbers, email addresses, credit card numbers, or location in messages nullifies TOR's effectiveness. Respectable VPNs like Mullvad are also an option. [More about VPNs](https://www.privacyguides.org/en/vpn/)    
-But honestly, if you care about anonymity so much just don't use Discord.
+But honestly, if you care about anonymity and privacy so much just don't use Discord.
 
 Credits:
 * ["You should never use Discord and here's why" post by marouan1510](https://old.reddit.com/r/privacy/comments/rsxeee/you_should_never_use_discord_and_heres_why/)
