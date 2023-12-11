@@ -1,4 +1,4 @@
-This is a list of all GoofCord features in no particular order. Kept more as a log.
+This is a list of all GoofCord features in no particular order. Kept more as a log. Very basic features are not included.
 
 ## Message Encryption
 Encrypts your messages with a password. [Read more](https://github.com/Milkshiift/GoofCord/wiki/Message-Encryption)    
