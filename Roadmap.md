@@ -1,9 +1,7 @@
 Features before 0.7.5 are not described.
 
-Features are marked done when a commit with that feature has been pushed, not when a new version is released.
-
-⚠️ - Top priority    
-🛑 - Cancelled
+Features are marked done when a commit with that feature has been pushed, not when a new version is released.    
+The higher the feature the more important it is.
 
 - [X] arRPC (Rich Presence) support.
 - [X] Ability for users to load their js scripts.
@@ -12,10 +10,9 @@ Features are marked done when a commit with that feature has been pushed, not wh
 - [X] Easy to use end-to-end message encryption.
 - [X] High resolution streaming.
 - [X] Ability to use user icons
-- [ ] ⚠️ Panic mode
-- [ ] Token encryption.
-- [ ] Add more Vencord support for script loader
+- [ ] Panic mode
 - [ ] Global Push-To-Talk
+- [ ] Add more Vencord support for script loader
 - [ ] "Tabs" support
 - [ ] Maybe switch to [supermium](https://github.com/win32ss/supermium-electron) if it ever comes out
 - [ ] Possibly Spacebar support (when it comes back to life).
