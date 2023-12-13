@@ -10,8 +10,9 @@ The higher the feature the more important it is.
 - [X] Easy to use end-to-end message encryption.
 - [X] High resolution streaming.
 - [X] Ability to use user icons
-- [ ] Panic mode
+- [ ] "Emergency purge"
 - [ ] Global Push-To-Talk
+- [ ] Key bind editor
 - [ ] Add more Vencord support for script loader
 - [ ] "Tabs" support
 - [ ] Maybe switch to [supermium](https://github.com/win32ss/supermium-electron) if it ever comes out
