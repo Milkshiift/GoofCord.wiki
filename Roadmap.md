@@ -15,8 +15,8 @@ The higher the feature the more important it is.
 - [ ] Bring GoofCord to flathub and other package managers
 - [ ] Global Push-To-Talk
 - [ ] Key bind editor
-- [ ] Add more Vencord support for script loader
+- [ ] Add more Vencord support for the script loader
 - [ ] "Tabs" support
 - [ ] Maybe switch to [supermium](https://github.com/win32ss/supermium-electron) if it ever comes out
-- [ ] Possibly Spacebar support (when it comes back to life).
+- [ ] Possibly Spacebar support
 
