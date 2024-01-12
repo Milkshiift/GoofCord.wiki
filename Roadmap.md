@@ -17,6 +17,7 @@ The higher the feature the more important it is.
 - [ ] Global Push-To-Talk
 - [ ] Key bind editor
 - [ ] Add more Vencord support for the script loader
+- [ ] Linux audio streaming support
 - [ ] "Tabs" support
 - [ ] Maybe switch to [supermium](https://github.com/win32ss/supermium-electron) if it ever comes out
 - [ ] Possibly Spacebar support
