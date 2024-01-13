@@ -7,7 +7,7 @@ Welcome to GoofCord! This guide will walk you through the steps to set up and un
 
 ## How to start?
 
-Run following commands to set everything up:     
+Run the following commands to set everything up:     
 ```bash
 git clone https://github.com/Milkshiift/GoofCord.git
 cd GoofCord
@@ -19,17 +19,19 @@ pnpm run start
 GoofCord's codebase is organized into several directories for clarity and maintainability. Here's a brief overview of the main directories and their purposes:
 
 ```
-assets --> Contains icons, fonts, and other assets used by the application
+assets --> Contains icons, fonts and static html/css/js
+assetsDev --> Assets that aren't included in the built app and are used elsewhere
 build --> Houses assets used by electron-builder for packaging the application
 dist --> Stores packaged builds of the application
-ts-out --> Typescript output in vanilla JavaScript
+ts-out --> Compiled Typescript output in vanilla JavaScript
 src --|
       |
-      | content --> Static html/css/js served inside of the app
-      | modules --> Houses application functions organized into separate files for cleaner code
+      | modules --> Houses different features of the app
       | preload --> Electron preload (this can access DOM), holds the titlebar and the contextBridge api
+      | config --> Contains everything related to the config
       | screenshare --> Holds files for the screen share 
       | settings --> Holds files for the settings window
+      | scriptLoader -> Holds files for the script loader
       | ipc.ts --> Manages (almost) all inter-process communication (IPC) calls
       | main.ts --> The core of the app where code execution begins
       | menu.ts --> Holds window state manager, and alt menu
