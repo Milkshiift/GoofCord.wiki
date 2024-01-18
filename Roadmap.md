@@ -10,9 +10,8 @@ The higher the feature the more important it is.
 - [X] Easy to use end-to-end message encryption.
 - [X] High resolution streaming.
 - [X] Ability to use user icons
+- [X] Add an option to disable window decorations
 - [ ] "Emergency purge"
-- [ ] Add an option to disable window decorations
-- [ ] Game allowlist/blocklist for rich presence
 - [ ] Bring GoofCord to flathub and other package managers
 - [ ] Global Push-To-Talk
 - [ ] Key bind editor
