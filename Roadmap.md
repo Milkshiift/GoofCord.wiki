@@ -11,8 +11,7 @@ The higher the feature the more important it is.
 - [X] High resolution streaming.
 - [X] Ability to use user icons
 - [X] Add an option to disable window decorations
-- [ ] "Emergency purge"
-- [ ] Bring GoofCord to flathub and other package managers
+- [ ] Bring GoofCord to snap and other package managers
 - [ ] Global Push-To-Talk
 - [ ] Key bind editor
 - [ ] Add more Vencord support for the script loader
