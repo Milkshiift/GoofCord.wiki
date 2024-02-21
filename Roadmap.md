@@ -17,5 +17,3 @@ The higher the feature the more important it is.
 - [ ] Add more Vencord support for the script loader
 - [ ] Linux audio streaming support
 - [ ] "Tabs" support
-- [ ] Possibly Spacebar support
-
