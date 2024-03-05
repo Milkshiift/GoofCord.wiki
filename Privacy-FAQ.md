@@ -14,7 +14,7 @@ There are also smaller things, like masking your user agent and changing YouTube
 * Safe, current level of security should be more than enough for most users. But you shouldn't think of it as a silver bullet, if you don't take extra security measures from your side, it's totally possible for a very interested party to uncover the contents of your messages.
 
 ## What steps can I take personally to improve privacy and anonymity?
-1. Use an encrypted DNS provider that blocks trackers and supports DoH like NextDNS or Quad9. [More about it.](https://www.privacyguides.org/en/dns/?h=dns)
+1. Use an encrypted DNS. [More about it.](https://www.privacyguides.org/en/dns/?h=dns)
 2. Refrain from installing official Discord client on your mobile device. Opt for a well-maintained custom mobile client that blocks trackers. You can find custom mobile clients in [this list](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties#mobile).
 3. Limit the data you provide to Discord. Avoid phone verification, email verification (use an email alias), disclosing credit card details, etc.
 4. Don't use Discord for personal, private messages without encryption. Discord can see everything you write.
