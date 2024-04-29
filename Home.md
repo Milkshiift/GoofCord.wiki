@@ -1,4 +1,4 @@
-This is a list of all GoofCord features in no particular order. Kept more as a log. Very basic features are not included.
+This is a list of almost all GoofCord features in no particular order. Kept more as a log. Very basic features are not included.
 
 ## Message Encryption
 Encrypts your messages with a password. [Read more](https://github.com/Milkshiift/GoofCord/wiki/Message-Encryption)    
@@ -40,7 +40,6 @@ It is possible to set a custom icon by providing a location to a png from GoofCo
 
 ## Dynamic icon
 Following Discord's behavior on Windows, this shows unread messages/pings count on GoofCord's icon instead of its tray. Overwrites the custom icon.    
-Dynamic icon doesn't work in Windows when pinned [https://github.com/Milkshiift/GoofCord/issues/3](https://github.com/Milkshiift/GoofCord/issues/3)
 
 ## Custom client mods
 You can specify a link to a custom client mod from the settings.
