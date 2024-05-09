@@ -11,26 +11,32 @@ Encrypts your messages with a password. [Read more](https://github.com/Milkshiif
 <p>Settings used for the screenshots</p>
 </div>
 
-## Script Loader
-Loads local JS scripts into Discord. [Read more](https://github.com/Milkshiift/GoofCord/wiki/Script-Loader)    
-
-## Tracking blocking
-Blocks Discord, Spotify and YouTube tracking with a blocklist and keyword blocking. Keywords can be found in firewall.ts and the default blocklist in utils.ts. You can also modify the blocklist from the settings.
-
 ## Screen share
 Allows screen share with custom resolution and framerate without nitro.    
 Resolution needs to be one of the default values: 144, 240, 360, 480, 720, 1080, etc.    
 <div><img src="https://github.com/Milkshiift/GoofCord/blob/main/assetsDev/wikiSceenShare.png?raw=true" width="256">
 <p>Screen share window picker</p></div>
+If you use Linux and Pipewire you will need to install pipewire-pulse for audio screensahring to work.
+
+Wayland is supported.
+
+## Script Loader
+Loads local JS scripts into Discord. [Read more](https://github.com/Milkshiift/GoofCord/wiki/Script-Loader)    
+
+## Tracking blocking
+Blocks Discord, Spotify and YouTube tracking with a blocklist and keyword blocking. Keywords and the default blocklist can be found in [assets/settings.json](https://github.com/Milkshiift/GoofCord/blob/main/assets/settings.json#L99). You can also modify the blocklist from the settings.
+
+## Transparent window support
+Transparency can be enabled from the settings, allowing the use of transclusent themes.
 
 ## Invidious embeds
-By default YouTube embeds are replaced with Invidious ones. To disable this go to the script folder from GoofCord settings and rename `BL12_invidiousEmbeds.js` to `BL12_invidiousEmbeds.js.disabled`
+By default YouTube embeds are replaced with Invidious ones. To disable this go to the scripts folder from GoofCord's settings and rename `14_invidiousEmbeds.js` to `14_invidiousEmbeds.js.disabled`
 
 ## Activity display using arRPC
 Display what you are playing with an open source re-implementation of Discord RPC - [arRPC](https://github.com/OpenAsar/arRPC).
 
 ## Console suppressor
-Suppresses useless Discord console messages to leave the room for important stuff.
+Suppresses useless Discord console messages to leave room for important stuff.
 
 ## Auto-start on OS boot
 You can enable this behavior in settings
