@@ -20,3 +20,32 @@ Two pretty complicated ways:
    2. Upload your built browser.js and browser.css somewhere on cloud (or even on a local server). Open GoofCord settings, select "custom" client mod, and put the download links of the files in the "Custom JS/CSS bundle" fields.
    3. Fully restart GoofCord two times with >5 seconds between the restarts so GC can download your bundles.
    4. Your custom plugins should now appear.
+
+## Can I load multiple client mods at the same time?
+Yes, but there will be no auto-updates for the second mod. Improvements for this functionality are planned, but here is how you can do this right now:
+1. GoofCord settings -> Click "Open extensions folder" button
+2. Copy the "loader" folder and name it something else. Don't use spaces or fancy characters
+3. Inside the new folder, open "dist" folder, and delete everything in it
+4. Put the .js file of your mod's browser build in the "dist" folder under the name "bundle.js". For Vencord, you can find it as "browser.js" in the [devbuild](https://github.com/Vendicated/Vencord/releases/tag/devbuild). For shelter, follow [this](https://github.com/uwu/shelter-builds/blob/main/shelter.js) link.
+5. Put the .css file of your mod's browser build in the "dist" folder under the name "bundle.css". For Vencord, it can be found in the same devbuild release. Shelter does not have this file, so skip this step.
+6. Fully restart GoofCord. You should now have two client mods running at the same time.
+
+## How can I change the Discord version/build?
+"Discord URL" option in the settings. You won't be logged in on the new version and your client mod settings will be lost. This can be reverted by switching to the previously used Discord version.
+
+## What features don't work without Vencord?
+- GoofCord Settings button in the Discord settings. Use Ctrl+Shift+' or tray icon to open the settings
+- Dynamic icon
+- Message encryption
+- Custom screenshare resolution and framerate
+- Activity display (arRPC)
+- Invidious embeds
+To mitigate this, you can load both Vencord and Shelter at the same time. [How-to]()
+
+## Laggy screenshare/stream
+
+## Where is the "Copy Link" context menu button on videos and gifs?
+Enable "WebContextMenus" Vencord plugin. Spellcheck suggestions will not work.
+
+## How can I enable global PTT (push to talk)?
+As of 1.4.2 you can't. But global push to talk support is planned
