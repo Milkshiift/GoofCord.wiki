@@ -39,10 +39,11 @@ Yes, but there will be no auto-updates for the second mod. Improvements for this
 - Message encryption
 - Custom screenshare resolution and framerate
 - Activity display (arRPC)
-- Invidious embeds
+- Invidious embeds    
 To mitigate this, you can load both Vencord and Shelter at the same time. [How-to](https://github.com/Milkshiift/GoofCord/wiki/FAQ#can-i-load-multiple-client-mods-at-the-same-time)
 
 ## Laggy screenshare/stream
+This is a widespread problem on custom standalone Discord clients. You can't do anything about it as a user. Possible improvements to screensharing are constantly looked for and are slowly making their way into GoofCord
 
 ## Where is the "Copy Link" context menu button on videos and gifs?
 Enable "WebContextMenus" Vencord plugin. Spellcheck suggestions will not work.
