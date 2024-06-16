@@ -1,5 +1,3 @@
-# WIP
-
 Use search for navigation. If you can't find the answer you're looking for, feel free to ask in our [Discord server](https://discord.gg/CZc4bpnjmm)     
 Entries are in no particular order
 
