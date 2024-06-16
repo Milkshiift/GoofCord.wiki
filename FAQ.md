@@ -40,7 +40,7 @@ Yes, but there will be no auto-updates for the second mod. Improvements for this
 - Custom screenshare resolution and framerate
 - Activity display (arRPC)
 - Invidious embeds
-To mitigate this, you can load both Vencord and Shelter at the same time. [How-to]()
+To mitigate this, you can load both Vencord and Shelter at the same time. [How-to](https://github.com/Milkshiift/GoofCord/wiki/FAQ#can-i-load-multiple-client-mods-at-the-same-time)
 
 ## Laggy screenshare/stream
 
