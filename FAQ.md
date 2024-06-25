@@ -60,3 +60,6 @@ TLDR: GoofCord is already as optimized as Electron and Discord allow it to be
 On my machine it takes ~250ms to initialize Electron, and another ~1.5 seconds to load Discord. GoofCord's functions take almost no time in loading because they are done asynchronously. As you may have guessed from the Memory section, Electron's and Discord's loading time can't be optimized, so the overall startup time can't be too.    
     
 Using a client that does not embed Discord but instead uses it's API's will resolve all the described problems (if they are). You can find the majority of them in the [Discord Client Encyclopedia](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties?tab=readme-ov-file#third-party-reimplementations). It does not make a clear distinction of what clients embed Discord, but generally if it's written in JavaScript or TypeScript it embeds Discord, which is the performance-costly option.
+
+## Notifications not appearing
+In the Discord settings in the Notifications tab, disable "Enable Desktop Notifications" and enable it again.
