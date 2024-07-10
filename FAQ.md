@@ -24,6 +24,15 @@ Complex answer: You can't, but you can build Vencord with the plugin included an
 ## Can I load multiple client mods at the same time?
 Yes, after 1.5.0 this can be easily done through the settings
 
+## How do I add a custom client mod?
+1. Select "custom" as one of the client mods in the settings
+2. Find links to JS and CSS bundles of your client mod. For a Vencord fork it's usually in the DevBuild, named browser.js and browser.css
+3. Paste the links into the respective "Custom bundle" fields
+4. Restart GoofCord 2 times
+
+## Why do I have to restart 2 times for my client mods to change/update?
+Client mods are downloaded after Discord is loaded to shorten loading times. So first restart downloads the mod, second actually uses it.
+
 ## How can I change the Discord version/build?
 "Discord URL" option in the settings. You won't be logged in on the new version and your client mod settings will be lost. This can be reverted by switching to the previously used Discord version.
 
@@ -45,8 +54,10 @@ TLDR: GoofCord is already as optimized as Electron and Discord allow it to be
 50% of the memory usage comes from Electron, other 50% from the Discord itself. This can't be optimized further by GoofCord
 ### Startup time
 On my machine it takes ~200ms to initialize Electron, and another ~1.5 seconds to load Discord. GoofCord's functions take almost no time in loading because they are done asynchronously. As you may have guessed from the Memory section, Electron's and Discord's loading time can't be optimized, so the overall startup time can't be too.    
+### CPU Usage
+...comes from Discord. GoofCord does basically nothing in the background.
     
-Using a client that does not embed Discord but instead uses it's API's will resolve all the described problems (if they are). You can find the majority of them in the [Discord Client Encyclopedia](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties?tab=readme-ov-file#third-party-reimplementations). It does not make a clear distinction of what clients embed Discord, but generally if it's written in JavaScript or TypeScript it embeds Discord, which is the performance-costly option.
+Using a client that does not embed Discord but instead uses its API's will resolve all the described problems (if they are). You can find the majority of them in the [Discord Client Encyclopedia](https://github.com/Discord-Client-Encyclopedia-Management/Discord3rdparties?tab=readme-ov-file#third-party-reimplementations). It does not make a clear distinction of what clients embed Discord, but generally if it's written in JavaScript or TypeScript it embeds Discord, which is the performance-costly option.
 
 ## Notifications not appearing
 In the Discord settings in the Notifications tab, disable "Enable Desktop Notifications" and enable it again.
