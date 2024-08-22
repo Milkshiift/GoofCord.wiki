@@ -62,4 +62,4 @@ Using a client that does not embed Discord and uses its API's instead will resol
 In the Discord settings in the Notifications tab, disable "Enable Desktop Notifications" and enable it again.
 
 ## Encryption passwords not saving
-See https://github.com/Milkshiift/GoofCord/issues/48. If that doesn't work, open a new issue or report in the Discord server.
+See https://github.com/Milkshiift/GoofCord/issues/48. If that doesn't work, report it in the issue or in the Discord server.
