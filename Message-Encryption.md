@@ -17,7 +17,5 @@ That's it! Message encryption should now be working.
 
 While message encryption can protect your messages from unauthorized access, a bad actor could potentially gain access to the contents of your encrypted messages in the following ways:
 
-- **Malware**: Malicious software could potentially act as a middleman in the encryption process, revealing the unencrypted contents.
-- **Malicious Scripts or Client Mods**: Compromised scripts or client modifications could also intercept and expose your messages.
-
-However, messages sent before a potential "infection" or compromise are mostly safe. Considering the relative unpopularity of GoofCord, a general attack is extremely unlikely, and you should consider targeted attacks as the only possibility of this happening.
+- **Malware**: On Windows (and potentially Linux) a malicious application could get access to message encryption passwords. macOS is safe from this.
+- **Malicious Scripts or Client Mods**: Compromised scripts or client modifications could also intercept and expose your messages. Messages sent before a potential infection are safe.
