@@ -1,7 +1,7 @@
-Last time this page was updated on version: 1.4.0
+Last time this page was updated on version: 1.7.0
 
 ## How does GoofCord enhance user privacy?
-1. **Blocking Tracking:** GoofCord prevents network requests to all unwanted tracking URLs, including Youtube and Spotify embed tracking.
+1. **Blocking Tracking:** GoofCord prevents network requests to all unwanted tracking URLs, including YouTube and Spotify embed tracking.
 2. **Containerizing Discord**: GoofCord isolates Discord, so it doesn't do unwanted or unexpected actions with your computer.
 3. **Message Encryption**: GoofCord can securely encrypt all your messages with end-to-end encryption, so no one except you and your recipient could see the messages.    
     
