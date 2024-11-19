@@ -3,7 +3,7 @@
 Message encryption allows you to encrypt your messages with a password, ensuring that only you and the recipient with the same password can read the message's contents. This feature uses [Stegcloak](https://github.com/KuroLabs/stegcloak) for encryption.     
 
 ## Step-by-step guide on how to enable message encryption
-1. **Open GoofCord Settings**: [How-to](https://github.com/Milkshiift/GoofCord?tab=readme-ov-file#how-can-i-access-the-settings-%EF%B8%8F)
+1. **Open GoofCord Settings**
 2. **Set Encryption Password(s)**: In the "Script loader and scripts settings" category, specify a password that will be used for encrypting messages. If you want to use multiple passwords (e.g., for different recipients), separate them with commas like this: `HelloWorld, test`. The specified passwords are stored encrypted using an OS key chain.
 3. **Share the Password**: Share the password(s) with the intended recipient(s) through a secure channel. They need to specify the password in their GoofCord settings as described in step 2.
 4. **Set a Cover Message (Optional)**: You can specify a cover message that will be visible to users without the password.
