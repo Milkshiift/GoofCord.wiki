@@ -9,6 +9,9 @@ Run:
 - `bun install` to install dependencies
 - `bun run start` to run GoofCord
 
+### A semi useful code diagram
+https://gitdiagram.com/Milkshiift/GoofCord
+
 # Folder structure
 ```text
 ├── assets — Contains static resources that are packaged with the app
