@@ -9,8 +9,7 @@ Run:
 - `bun install` to install dependencies
 - `bun run start` to run GoofCord
 
-# How GoofCord works
-## Folder structure
+# Folder structure
 ```text
 ├── assets — Contains static resources that are packaged with the app
 │   ├── badges — Badges used for showing pings ("Dynamic icon" setting)
@@ -28,9 +27,9 @@ Run:
         └── settings
             └── cloud
 ```
-## Settings
-All settings definitions are stored in settingsSchema.ts. This is the only file you need to modify to add a setting. Build scripts will automatically generate types and localization files.
-### Entries
+# Settings
+GoofCord uses a centralized settings system managed through the `settingsSchema.ts` file. This file defines all available settings, their types, default values, and how they are displayed in the settings window.
+## Entries
 ```text
 Default entry (question marks are optionals):
 // Key that is actually used by getConfig, setConfig, etc.
@@ -62,3 +61,54 @@ A button. The name MUST start with "button-"
 	onClick // A string containing a function that will be executed on click. That function should be first exposed in settings/preload.mts contextBridge.exposeInMainWorld
 }
 ```
+## Adding a New Setting
+
+To add a new setting to GoofCord:
+
+1. **Define the Setting:** Add a new entry to the `settingsSchema.ts` file, following the structure and properties described above.
+2. **Generate Types and Localization:** Run `bun run build` or `bun run start`. This will automatically generate the necessary types in `src/configTypes.d.ts` and update the localization files in `assets/lang`.
+3. **Use the Setting:** Access the setting in the code using `getConfig` and `setConfig` functions from config.ts
+
+
+
+
+# IPC
+https://www.electronjs.org/docs/latest/tutorial/ipc    
+IPC is needed to call code from the main process in the renderer process (preload) and vice versa. GoofCord uses a code generation approach for IPC to make defining IPC channels easier.    
+Here is an example of how to turn a simple function into a channel the GoofCord way:
+1. Starting function:
+```ts
+// Located in hello.ts
+function helloWorld(string name) {
+    console.log("Hello "+name+"!");
+}
+```
+2. Modify it like this to turn it into a channel:
+```ts
+// Must be exported
+// A type parameter "<IPCHandle>" is added. This tells the build script that it's an async IPC channel
+// This can be either IPCHandle or IPCOn. IPCHandle generates ipcMain.handle, which is async and is called with: await ipcRenderer.invoke()
+// IPCOn generates ipcMain.on, which is synchronous and is called with: ipcRenderer.sendSync()
+// Prefer IPCHandle
+export function helloWorld<IPCHandle>(string name) {
+    console.log("Hello "+name+"!");
+}
+```
+3. When `bun run build` is executed, build scripts will generate the channel in ipcGen.ts, with a name `functionFileName:functionName`:
+```ts
+import { helloWorld } from "./hello.ts";
+ipcMain.handle("hello:helloWorld", (event, name) => { return helloWorld(name); });
+```
+4. Use the channel in the renderer process:
+```ts
+await ipcRenderer.invoke("hello:helloWorld", "Goofball");
+```
+
+# Localization
+Localization files are stored in assets/lang. New strings can be added in en-US.json. NEVER modify other localization files, that should be done through Weblate to avoid merge conflicts.     
+String keys follow a naming convention, using kebabCase for names and combining categories using dashes.     
+For example: `"menu-edit-selectAll": "Select all"` ("menu" is the main category, "edit" is a subcategory, "selectAll" is a name, all combined by dashes)     
+String keys starting with `category-` or `opt-` are auto-generated from settingsSchema.ts.    
+    
+In code, the strings can be accessed with `i(keyName)` from modules/localization.ts. If the string is not found in the user selected language, en-US is used as a fallback.     
+All strings that the user will ever see should be localized.
