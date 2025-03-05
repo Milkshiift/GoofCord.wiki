@@ -9,9 +9,6 @@ Run:
 - `bun install` to install dependencies
 - `bun run start` to run GoofCord
 
-### A semi useful code diagram
-https://gitdiagram.com/Milkshiift/GoofCord
-
 # Folder structure
 ```text
 ├── assets — Contains static resources that are packaged with the app
@@ -52,7 +49,7 @@ settingKey: {
 	}
 }
 
-Hidden entry that will not be shown in the settings window:
+Hidden setting that will not be shown in the settings window:
 settingKey: {
 	defaultValue, // Default value with the same type as outputType
 	outputType: "string", // Any default TypeScript type
@@ -108,7 +105,7 @@ await ipcRenderer.invoke("hello:helloWorld", "Goofball");
 ```
 
 # Localization
-Localization files are stored in assets/lang. New strings can be added in en-US.json. NEVER modify other localization files, that should be done through Weblate to avoid merge conflicts.     
+Localization files are stored in assets/lang. New strings can be added in en-US.json. Never modify other localization files, that should be done through Weblate to avoid merge conflicts.     
 String keys follow a naming convention, using kebabCase for names and combining categories using dashes.     
 For example: `"menu-edit-selectAll": "Select all"` ("menu" is the main category, "edit" is a subcategory, "selectAll" is a name, all combined by dashes)     
 String keys starting with `category-` or `opt-` are auto-generated from settingsSchema.ts.    
