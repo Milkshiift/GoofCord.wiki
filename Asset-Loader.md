@@ -6,5 +6,8 @@ Asset loader is a feature that allows loading of custom JS and CSS code from a l
 
 Assets are loaded in alphanumerical order (on all systems?) and as soon as possible
 
+# CSS Hot reloading
+.css files are immediately loaded on change
+
 # Disabling scripts
 You can stop a script from loading by appending ".disable" to its name.    
