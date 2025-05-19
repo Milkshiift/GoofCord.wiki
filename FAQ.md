@@ -45,9 +45,6 @@ Use "motion" optimization
 ## Where is the "Copy Link" context menu button on videos and gifs?
 Enable "WebContextMenus" Vencord plugin. Spellcheck suggestions will not work. There is no shelter alternative.
 
-## How can I enable global PTT (push to talk)?
-Support is planned for 1.9.0. See [#17](https://github.com/Milkshiift/GoofCord/issues/17)
-
 ## macOS: GoofCord is damaged and can't be opened
 See this issue: https://github.com/Milkshiift/GoofCord/issues/7
 
