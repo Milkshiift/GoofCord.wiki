@@ -19,9 +19,3 @@ There are also smaller things, like masking your user agent and changing YouTube
 3. Don't use Discord for personal, private messages without encryption. Discord can see everything you write.
 4. Don't connect your accounts to Discord through "Connections" or specify them in "About me".
 5. Disable "Use data to improve Discord" and "Use data to customize my Discord experience" under the "Privacy & Safety" tab in the Discord settings.
-
-Credits:
-* Chrome's devtools networking tab
-* ["You should never use Discord and here's why" post by marouan1510](https://old.reddit.com/r/privacy/comments/rsxeee/you_should_never_use_discord_and_heres_why/)
-* [Discord Sandboxed](https://github.com/khlam/discord-sandboxed)
-* [WebCord](https://github.com/SpacingBat3/WebCord)
