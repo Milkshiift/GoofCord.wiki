@@ -5,7 +5,7 @@ Entries are in no particular order and could be outdated
 Issues are for bugs/requests, Discord is for questions.
 
 ## GoofCord loads, but Discord shows a black screen
-If you are using a VPN, try disabling it or changing the protocol. Discord may be blocking it.
+If you are using a VPN, try disabling it or changing the country or protocol. Discord may be blocking it.
 
 ## How do I enable/use rich presence?
 Enable "Activity display" setting in the GoofCord settings. No extra steps should be required ([Unless using flatpak](https://github.com/flathub/io.github.milkshiift.GoofCord?tab=readme-ov-file#discord-rich-presence)).    
