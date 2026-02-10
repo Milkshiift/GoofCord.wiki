@@ -1,3 +1,5 @@
+Note: This hasn't yet been updated to account refactors made in 2.0.0. The "Folder structure" section is outdated
+
 # Getting started
 Install:
 - [Node.js](https://nodejs.org) (most recent stable version). Node.js is the main JS runtime    
