@@ -8,12 +8,12 @@ This feature allows setting keybind shortcuts that work even when GoofCord is no
 2. Navigate to the **Keybinds** tab
 3. Select an action and record your desired keybind
 
-If you run into issues, see [Platform Compatibility](#platform-compatibility) or [known issues](todo link).
+If you run into problems, see [Platform Compatibility](#platform-compatibility) and [known issues](https://github.com/Milkshiift/GoofCord/issues/184).
 
 # Platform Compatibility
 
 ## Windows
-Should work out of the box, except for the problems listed in the [known issues](todo link).
+Should work out of the box, except for the problems listed in the [known issues](https://github.com/Milkshiift/GoofCord/issues/184).
 
 ## Linux
 
@@ -32,7 +32,7 @@ This flow will hopefully be improved in the future.
 **Note:** "Toggle ..." actions activate on key release, so both `--keybind-down` and `--keybind-up` must be passed in succession.
 
 ### X11
-Should work out of the box, except for the problems listed in the [known issues](todo link).
+Should work out of the box, except for the problems listed in the [known issues](https://github.com/Milkshiift/GoofCord/issues/184).
 
 ## macOS
 Currently unsupported. Tracking issue: https://github.com/tuxinal/venbind/issues/6
